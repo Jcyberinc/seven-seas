@@ -6,4 +6,8 @@ ENV PORT=8080
 EXPOSE 8080
 
 COPY nginx/default.conf.template /etc/nginx/templates/default.conf.template
-COPY . /usr/share/nginx/html
+COPY index.html game.json /usr/share/nginx/html/
+COPY src /usr/share/nginx/html/src
+COPY styles /usr/share/nginx/html/styles
+COPY assets /usr/share/nginx/html/assets
+COPY vendor /usr/share/nginx/html/vendor
