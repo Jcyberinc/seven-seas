@@ -1,0 +1,10 @@
+.git
+.github
+.dockerignore
+Dockerfile
+railway.json
+nginx
+README.md
+*.md
+.DS_Store
+node_modules
